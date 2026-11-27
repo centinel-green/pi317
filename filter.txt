@@ -25,6 +25,7 @@ indianexpress.com##p:has-text(Also read:)
 indianexpress.com##p:has-text(ALSO READ |)
 indianexpress.com##p:has-text(Also Read |)
 indianexpress.com##p:has-text(FOLLOW LIVE |)
+indianexpress.com##p:has-text(FROM THE ARCHIVES |)
 
 indianexpress.com##.rightpanel
 indianexpress.com###jetpack_most_read_posts_list
